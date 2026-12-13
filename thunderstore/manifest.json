@@ -1,0 +1,9 @@
+{
+  "name": "LocalSplitScreen",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Midorina/gwyf-local-splitscreen",
+  "description": "Local split-screen co-op: 2-4 players on one PC, each in a tiled window with their own controller. Windows and Linux (Proton).",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}

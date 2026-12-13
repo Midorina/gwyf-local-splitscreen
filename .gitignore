@@ -1,0 +1,10 @@
+# build output
+build/
+dist/
+src/bin/
+src/obj/
+# local-only: never commit game files or decompiled game code
+lib/
+decomp/
+*.dll
+*.pdb
